@@ -1,0 +1,13 @@
+P_ID   , P_Name,P_Age,P_Gender,D_Id,Disease ,P_NO.,Treatment_cost
+201,Mr. Jain,59,Male,103,Dermatology,4872893289,12669
+202,Mrs. Neetu ,60,Female,101,Cardiology,4993238213,14648
+203,Mr.Matt,62,Male,104,Orthopedics,1819881689,802
+204,Mrs.George ,50,Female,101,Cardiology,2942534443,4842
+205,Mr.Jayantilal,78,Male,103,Dermatology,9967803147,2888
+206,Mr. Desai ,20,Male,101,Cardiology,8165895198,1470
+207,Mrs.Dhruvi,81,Female,103,Dermatology,8563556726,10835
+208,Mrs. Amrita,77,Female,102,Neurology,8993542583,7950
+209,Mrs.Adhya,83,Female,102,Neurology,5877735150,6983
+210,Mrs.Aisha,39,Female,101,Cardiology,2432873572,6982
+211,Mr. Arjun,19,Male,102,Neurology,6815417656,2321
+212,Mr. Rudra,67,Male,103,Dermatology,5957451919,7210
